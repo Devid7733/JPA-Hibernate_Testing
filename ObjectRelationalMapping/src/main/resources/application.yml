@@ -1,0 +1,12 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/store_db
+    username: devid
+    password: "123"
+  jpa:
+    hibernate:
+      ddl-auto: update # Hibernate creates tables inside store_db automatically
+    properties:
+      hibernate:
+        show_sql: false
+        format_sql: false
